@@ -1,0 +1,9 @@
+out/
+qa/
+voice_*
+mix_*
+raw_*
+plan.json
+publish.json
+logos/*.png
+__pycache__/
