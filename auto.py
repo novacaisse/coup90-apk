@@ -246,7 +246,10 @@ def cmd_voices(path):
                 t0, t1 = merged[i1][1], merged[i2 - 1][2]; n = j2 - j1
                 out += [[disp[j1 + k], t0 + (t1 - t0) * k / n, t0 + (t1 - t0) * (k + 1) / n] for k in range(n)]
             elif tag == 'delete': pass
-            elif tag == 'insert': die(f'{name}: mots du texte absents de la voix : {disp[j1:j2]}')
+            elif tag == 'insert':
+                if out and all(norm(x) == '' for x in disp[j1:j2]):  # ponctuation seule (ex. « : ») : colle au mot précédent
+                    out += [[x, out[-1][2], out[-1][2]] for x in disp[j1:j2]]
+                else: die(f'{name}: mots du texte absents de la voix : {disp[j1:j2]}')
         ratio = sm.ratio()
         if len(out) != len(disp): die(f'{name}: alignement voix/texte incomplet ({len(out)}/{len(disp)})')
         url = m['url']
