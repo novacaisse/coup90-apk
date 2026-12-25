@@ -1,1 +1,821 @@
-{}
+{
+ "form_922": [
+  {
+   "date": "2026-12-18T14:00:00+00:00",
+   "h": 20712,
+   "a": 922,
+   "hn": "JS Jijel",
+   "an": "CA Batna",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-12T13:00:00+00:00",
+   "h": 922,
+   "a": 920,
+   "hn": "CA Batna",
+   "an": "MO Bejaia",
+   "hg": 5,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-04T14:00:00+00:00",
+   "h": 10713,
+   "a": 922,
+   "hn": "MO Constantine",
+   "an": "CA Batna",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-20T14:00:00+00:00",
+   "h": 922,
+   "a": 933,
+   "hn": "CA Batna",
+   "an": "JSM Skikda",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-06T14:00:00+00:00",
+   "h": 922,
+   "a": 915,
+   "hn": "CA Batna",
+   "an": "Paradou AC",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-10-30T14:00:00+00:00",
+   "h": 10806,
+   "a": 922,
+   "hn": "Teleghma",
+   "an": "CA Batna",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_10735": [
+  {
+   "date": "2026-12-19T13:00:00+00:00",
+   "h": 10735,
+   "a": 10806,
+   "hn": "CR Béni Thour",
+   "an": "Teleghma",
+   "hg": 2,
+   "ag": 4,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-12T13:00:00+00:00",
+   "h": 10708,
+   "a": 10735,
+   "hn": "US Chaouia",
+   "an": "CR Béni Thour",
+   "hg": 3,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-05T13:00:00+00:00",
+   "h": 10735,
+   "a": 915,
+   "hn": "CR Béni Thour",
+   "an": "Paradou AC",
+   "hg": 0,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-21T13:00:00+00:00",
+   "h": 936,
+   "a": 10735,
+   "hn": "Khroub",
+   "an": "CR Béni Thour",
+   "hg": 3,
+   "ag": 2,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-10T14:00:00+00:00",
+   "h": 20712,
+   "a": 10735,
+   "hn": "JS Jijel",
+   "an": "CR Béni Thour",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-06T14:00:00+00:00",
+   "h": 10735,
+   "a": 1071,
+   "hn": "CR Béni Thour",
+   "an": "NC Magra",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_1070": [
+  {
+   "date": "2026-12-19T13:00:00+00:00",
+   "h": 919,
+   "a": 1070,
+   "hn": "Usm El Harrach",
+   "an": "Mostaganem",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-11T14:00:00+00:00",
+   "h": 1070,
+   "a": 28238,
+   "hn": "Mostaganem",
+   "an": "Taghit",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-05T13:00:00+00:00",
+   "h": 935,
+   "a": 1070,
+   "hn": "RC Kouba",
+   "an": "Mostaganem",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-20T14:00:00+00:00",
+   "h": 1070,
+   "a": 924,
+   "hn": "Mostaganem",
+   "an": "ASM Oran",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-07T14:00:00+00:00",
+   "h": 10786,
+   "a": 1070,
+   "hn": "Tiaret",
+   "an": "Mostaganem",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-10-30T14:00:00+00:00",
+   "h": 1070,
+   "a": 934,
+   "hn": "Mostaganem",
+   "an": "MC Saida",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_937": [
+  {
+   "date": "2026-12-19T13:00:00+00:00",
+   "h": 937,
+   "a": 912,
+   "hn": "RC Arba",
+   "an": "Blida",
+   "hg": 0,
+   "ag": 2,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-11T14:00:00+00:00",
+   "h": 10743,
+   "a": 937,
+   "hn": "El Bayadh",
+   "an": "RC Arba",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-05T13:00:00+00:00",
+   "h": 924,
+   "a": 937,
+   "hn": "ASM Oran",
+   "an": "RC Arba",
+   "hg": 3,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-01T13:00:00+00:00",
+   "h": 937,
+   "a": 934,
+   "hn": "RC Arba",
+   "an": "MC Saida",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-20T14:00:00+00:00",
+   "h": 937,
+   "a": 935,
+   "hn": "RC Arba",
+   "an": "RC Kouba",
+   "hg": 0,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-10T14:00:00+00:00",
+   "h": 928,
+   "a": 937,
+   "hn": "WA Tlemcen",
+   "an": "RC Arba",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_10806": [
+  {
+   "date": "2026-12-19T13:00:00+00:00",
+   "h": 10735,
+   "a": 10806,
+   "hn": "CR Béni Thour",
+   "an": "Teleghma",
+   "hg": 2,
+   "ag": 4,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-12T13:00:00+00:00",
+   "h": 10806,
+   "a": 10713,
+   "hn": "Teleghma",
+   "an": "MO Constantine",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-04T14:00:00+00:00",
+   "h": 10810,
+   "a": 10806,
+   "hn": "Azazga",
+   "an": "Teleghma",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-21T13:00:00+00:00",
+   "h": 10806,
+   "a": 20712,
+   "hn": "Teleghma",
+   "an": "JS Jijel",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-06T14:00:00+00:00",
+   "h": 933,
+   "a": 10806,
+   "hn": "JSM Skikda",
+   "an": "Teleghma",
+   "hg": 3,
+   "ag": 2,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-10-30T14:00:00+00:00",
+   "h": 10806,
+   "a": 922,
+   "hn": "Teleghma",
+   "an": "CA Batna",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_20696": [
+  {
+   "date": "2026-12-19T13:00:00+00:00",
+   "h": 20696,
+   "a": 10708,
+   "hn": "IRB Nezla",
+   "an": "US Chaouia",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-12T13:00:00+00:00",
+   "h": 1069,
+   "a": 20696,
+   "hn": "USM Annaba",
+   "an": "IRB Nezla",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-05T13:00:00+00:00",
+   "h": 20696,
+   "a": 936,
+   "hn": "IRB Nezla",
+   "an": "Khroub",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-21T13:00:00+00:00",
+   "h": 915,
+   "a": 20696,
+   "hn": "Paradou AC",
+   "an": "IRB Nezla",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-10T14:00:00+00:00",
+   "h": 920,
+   "a": 20696,
+   "hn": "MO Bejaia",
+   "an": "IRB Nezla",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-06T14:00:00+00:00",
+   "h": 20696,
+   "a": 26608,
+   "hn": "IRB Nezla",
+   "an": "Nrb Beni Oulbene",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_10708": [
+  {
+   "date": "2026-12-19T13:00:00+00:00",
+   "h": 20696,
+   "a": 10708,
+   "hn": "IRB Nezla",
+   "an": "US Chaouia",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-12T13:00:00+00:00",
+   "h": 10708,
+   "a": 10735,
+   "hn": "US Chaouia",
+   "an": "CR Béni Thour",
+   "hg": 3,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-04T14:00:00+00:00",
+   "h": 20712,
+   "a": 10708,
+   "hn": "JS Jijel",
+   "an": "US Chaouia",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-21T13:00:00+00:00",
+   "h": 10708,
+   "a": 920,
+   "hn": "US Chaouia",
+   "an": "MO Bejaia",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-07T14:00:00+00:00",
+   "h": 10713,
+   "a": 10708,
+   "hn": "MO Constantine",
+   "an": "US Chaouia",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-10-31T14:00:00+00:00",
+   "h": 10708,
+   "a": 933,
+   "hn": "US Chaouia",
+   "an": "JSM Skikda",
+   "hg": 3,
+   "ag": 2,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_10810": [
+  {
+   "date": "2026-12-18T14:00:00+00:00",
+   "h": 10810,
+   "a": 1069,
+   "hn": "Azazga",
+   "an": "USM Annaba",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-11T14:00:00+00:00",
+   "h": 936,
+   "a": 10810,
+   "hn": "Khroub",
+   "an": "Azazga",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-04T14:00:00+00:00",
+   "h": 10810,
+   "a": 10806,
+   "hn": "Azazga",
+   "an": "Teleghma",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-21T13:00:00+00:00",
+   "h": 26608,
+   "a": 10810,
+   "hn": "Nrb Beni Oulbene",
+   "an": "Azazga",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-06T14:00:00+00:00",
+   "h": 10810,
+   "a": 10712,
+   "hn": "Azazga",
+   "an": "MSP Batna",
+   "hg": 3,
+   "ag": 2,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-10-31T14:00:00+00:00",
+   "h": 1071,
+   "a": 10810,
+   "hn": "NC Magra",
+   "an": "Azazga",
+   "hg": 3,
+   "ag": 0,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_933": [
+  {
+   "date": "2026-12-19T13:00:00+00:00",
+   "h": 920,
+   "a": 933,
+   "hn": "MO Bejaia",
+   "an": "JSM Skikda",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-12T13:00:00+00:00",
+   "h": 933,
+   "a": 20712,
+   "hn": "JSM Skikda",
+   "an": "JS Jijel",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-04T14:00:00+00:00",
+   "h": 933,
+   "a": 1069,
+   "hn": "JSM Skikda",
+   "an": "USM Annaba",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-20T14:00:00+00:00",
+   "h": 922,
+   "a": 933,
+   "hn": "CA Batna",
+   "an": "JSM Skikda",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-10T14:00:00+00:00",
+   "h": 915,
+   "a": 933,
+   "hn": "Paradou AC",
+   "an": "JSM Skikda",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-06T14:00:00+00:00",
+   "h": 933,
+   "a": 10806,
+   "hn": "JSM Skikda",
+   "an": "Teleghma",
+   "hg": 3,
+   "ag": 2,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_10713": [
+  {
+   "date": "2026-12-19T13:00:00+00:00",
+   "h": 10713,
+   "a": 1071,
+   "hn": "MO Constantine",
+   "an": "NC Magra",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-12T13:00:00+00:00",
+   "h": 10806,
+   "a": 10713,
+   "hn": "Teleghma",
+   "an": "MO Constantine",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-12-04T14:00:00+00:00",
+   "h": 10713,
+   "a": 922,
+   "hn": "MO Constantine",
+   "an": "CA Batna",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-21T13:00:00+00:00",
+   "h": 1069,
+   "a": 10713,
+   "hn": "USM Annaba",
+   "an": "MO Constantine",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-11-07T14:00:00+00:00",
+   "h": 10713,
+   "a": 10708,
+   "hn": "MO Constantine",
+   "an": "US Chaouia",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2026-10-30T14:00:00+00:00",
+   "h": 915,
+   "a": 10713,
+   "hn": "Paradou AC",
+   "an": "MO Constantine",
+   "hg": 5,
+   "ag": 2,
+   "lg": "Ligue 2"
+  }
+ ],
+ "h2h_922_10735": [
+  {
+   "date": "2026-02-17T13:00:00+00:00",
+   "h": 10735,
+   "a": 922,
+   "hn": "CR Béni Thour",
+   "an": "CA Batna",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2025-10-17T14:00:00+00:00",
+   "h": 922,
+   "a": 10735,
+   "hn": "CA Batna",
+   "an": "CR Béni Thour",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Ligue 2"
+  }
+ ],
+ "form_26805": [
+  {
+   "date": "2026-12-20T15:00:00+00:00",
+   "h": 6411,
+   "a": 26805,
+   "hn": "Asante Kotoko",
+   "an": "Port City",
+   "hg": 3,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-13T15:00:00+00:00",
+   "h": 26805,
+   "a": 8079,
+   "hn": "Port City",
+   "an": "Aduana Stars",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-06T15:00:00+00:00",
+   "h": 20022,
+   "a": 26805,
+   "hn": "Samartex",
+   "an": "Port City",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-22T15:00:00+00:00",
+   "h": 26805,
+   "a": 13882,
+   "hn": "Port City",
+   "an": "Heart of Lions",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-15T15:00:00+00:00",
+   "h": 21071,
+   "a": 26805,
+   "hn": "Debibi United",
+   "an": "Port City",
+   "hg": 1,
+   "ag": 3,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-08T15:00:00+00:00",
+   "h": 26805,
+   "a": 22763,
+   "hn": "Port City",
+   "an": "Basake Holy Stars",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Premier League"
+  }
+ ],
+ "form_21093": [
+  {
+   "date": "2026-12-20T15:00:00+00:00",
+   "h": 21093,
+   "a": 4450,
+   "hn": "Swedru All Blacks",
+   "an": "Dreams",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-12T15:00:00+00:00",
+   "h": 12249,
+   "a": 21093,
+   "hn": "Hearts of Oak",
+   "an": "Swedru All Blacks",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-05T15:00:00+00:00",
+   "h": 21093,
+   "a": 8099,
+   "hn": "Swedru All Blacks",
+   "an": "Bechem United",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-22T15:00:00+00:00",
+   "h": 17993,
+   "a": 21093,
+   "hn": "Bibiani Gold Stars",
+   "an": "Swedru All Blacks",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-15T15:00:00+00:00",
+   "h": 21093,
+   "a": 12244,
+   "hn": "Swedru All Blacks",
+   "an": "Berekum Chelsea",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-08T15:00:00+00:00",
+   "h": 12255,
+   "a": 21093,
+   "hn": "Medeama",
+   "an": "Swedru All Blacks",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Premier League"
+  }
+ ],
+ "h2h_26805_21093": [],
+ "h2h_1070_937": [
+  {
+   "date": "2025-12-13T13:00:00+00:00",
+   "h": 937,
+   "a": 1070,
+   "hn": "RC Arba",
+   "an": "Mostaganem",
+   "hg": 0,
+   "ag": 1,
+   "lg": "Coupe Nationale"
+  },
+  {
+   "date": "2024-05-24T15:00:00+00:00",
+   "h": 937,
+   "a": 1070,
+   "hn": "RC Arba",
+   "an": "Mostaganem",
+   "hg": 1,
+   "ag": 2,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2024-01-20T11:00:00+00:00",
+   "h": 1070,
+   "a": 937,
+   "hn": "Mostaganem",
+   "an": "RC Arba",
+   "hg": 4,
+   "ag": 1,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2013-03-16T14:00:00+00:00",
+   "h": 1070,
+   "a": 937,
+   "hn": "Mostaganem",
+   "an": "RC Arba",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Ligue 2"
+  },
+  {
+   "date": "2012-11-06T14:00:00+00:00",
+   "h": 937,
+   "a": 1070,
+   "hn": "RC Arba",
+   "an": "Mostaganem",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Ligue 2"
+  }
+ ]
+}
