@@ -817,5 +817,377 @@
    "ag": 1,
    "lg": "Ligue 2"
   }
+ ],
+ "form_64": [
+  {
+   "date": "2026-12-19T15:00:00+00:00",
+   "h": 50,
+   "a": 64,
+   "hn": "Manchester City",
+   "an": "Hull City",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-14T20:00:00+00:00",
+   "h": 64,
+   "a": 47,
+   "hn": "Hull City",
+   "an": "Tottenham",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-05T15:00:00+00:00",
+   "h": 35,
+   "a": 64,
+   "hn": "Bournemouth",
+   "an": "Hull City",
+   "hg": 0,
+   "ag": 2,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-02T19:30:00+00:00",
+   "h": 64,
+   "a": 65,
+   "hn": "Hull City",
+   "an": "Nottingham Forest",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-29T14:05:00+00:00",
+   "h": 52,
+   "a": 64,
+   "hn": "Crystal Palace",
+   "an": "Hull City",
+   "hg": 2,
+   "ag": 3,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-22T14:00:00+00:00",
+   "h": 64,
+   "a": 51,
+   "hn": "Hull City",
+   "an": "Brighton",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Premier League"
+  }
+ ],
+ "form_40": [
+  {
+   "date": "2026-12-19T17:30:00+00:00",
+   "h": 40,
+   "a": 47,
+   "hn": "Liverpool",
+   "an": "Tottenham",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-16T20:00:00+00:00",
+   "h": 40,
+   "a": 35,
+   "hn": "Liverpool",
+   "an": "Bournemouth",
+   "hg": 4,
+   "ag": 2,
+   "lg": "League Cup"
+  },
+  {
+   "date": "2026-12-12T15:00:00+00:00",
+   "h": 40,
+   "a": 63,
+   "hn": "Liverpool",
+   "an": "Leeds",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-09T20:00:00+00:00",
+   "h": 40,
+   "a": 212,
+   "hn": "Liverpool",
+   "an": "FC Porto",
+   "hg": 1,
+   "ag": 2,
+   "lg": "UEFA Champions League"
+  },
+  {
+   "date": "2026-12-05T12:30:00+00:00",
+   "h": 49,
+   "a": 40,
+   "hn": "Chelsea",
+   "an": "Liverpool",
+   "hg": 3,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-02T19:30:00+00:00",
+   "h": 40,
+   "a": 746,
+   "hn": "Liverpool",
+   "an": "Sunderland",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Premier League"
+  }
+ ],
+ "form_57": [
+  {
+   "date": "2026-12-20T14:00:00+00:00",
+   "h": 51,
+   "a": 57,
+   "hn": "Brighton",
+   "an": "Ipswich",
+   "hg": 4,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-12T15:00:00+00:00",
+   "h": 57,
+   "a": 34,
+   "hn": "Ipswich",
+   "an": "Newcastle",
+   "hg": 0,
+   "ag": 3,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-05T15:00:00+00:00",
+   "h": 63,
+   "a": 57,
+   "hn": "Leeds",
+   "an": "Ipswich",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-01T20:00:00+00:00",
+   "h": 1346,
+   "a": 57,
+   "hn": "Coventry",
+   "an": "Ipswich",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-28T17:30:00+00:00",
+   "h": 57,
+   "a": 66,
+   "hn": "Ipswich",
+   "an": "Aston Villa",
+   "hg": 2,
+   "ag": 2,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-21T15:00:00+00:00",
+   "h": 47,
+   "a": 57,
+   "hn": "Tottenham",
+   "an": "Ipswich",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Premier League"
+  }
+ ],
+ "form_55": [
+  {
+   "date": "2026-12-19T12:30:00+00:00",
+   "h": 55,
+   "a": 34,
+   "hn": "Brentford",
+   "an": "Newcastle",
+   "hg": 1,
+   "ag": 4,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-12T15:00:00+00:00",
+   "h": 36,
+   "a": 55,
+   "hn": "Fulham",
+   "an": "Brentford",
+   "hg": 0,
+   "ag": 2,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-05T20:00:00+00:00",
+   "h": 55,
+   "a": 50,
+   "hn": "Brentford",
+   "an": "Manchester City",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-02T20:15:00+00:00",
+   "h": 55,
+   "a": 42,
+   "hn": "Brentford",
+   "an": "Arsenal",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-28T15:00:00+00:00",
+   "h": 33,
+   "a": 55,
+   "hn": "Manchester United",
+   "an": "Brentford",
+   "hg": 0,
+   "ag": 4,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-23T20:00:00+00:00",
+   "h": 55,
+   "a": 45,
+   "hn": "Brentford",
+   "an": "Everton",
+   "hg": 4,
+   "ag": 0,
+   "lg": "Premier League"
+  }
+ ],
+ "form_965": [
+  {
+   "date": "2026-12-23T18:00:00+00:00",
+   "h": 3453,
+   "a": 965,
+   "hn": "Maghreb Fès",
+   "an": "Moghreb Tetouan",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2026-12-11T18:00:00+00:00",
+   "h": 971,
+   "a": 965,
+   "hn": "Kawkab Marrakech",
+   "an": "Moghreb Tetouan",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2026-12-06T18:00:00+00:00",
+   "h": 965,
+   "a": 14806,
+   "hn": "Moghreb Tetouan",
+   "an": "UTS Rabat",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2026-11-27T18:00:00+00:00",
+   "h": 18753,
+   "a": 965,
+   "hn": "Amal Tiznit",
+   "an": "Moghreb Tetouan",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2026-11-07T20:00:00+00:00",
+   "h": 965,
+   "a": 22218,
+   "hn": "Moghreb Tetouan",
+   "an": "CODM Meknès",
+   "hg": 0,
+   "ag": 1,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2026-10-31T18:00:00+00:00",
+   "h": 968,
+   "a": 965,
+   "hn": "Wydad AC",
+   "an": "Moghreb Tetouan",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Botola Pro"
+  }
+ ],
+ "form_969": [
+  {
+   "date": "2026-12-23T20:00:00+00:00",
+   "h": 969,
+   "a": 18753,
+   "hn": "FAR Rabat",
+   "an": "Amal Tiznit",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2026-12-19T19:00:00+00:00",
+   "h": 969,
+   "a": 8057,
+   "hn": "FAR Rabat",
+   "an": "Azam",
+   "hg": 1,
+   "ag": 0,
+   "lg": "CAF Confederation Cup"
+  },
+  {
+   "date": "2026-12-13T20:00:00+00:00",
+   "h": 14806,
+   "a": 969,
+   "hn": "UTS Rabat",
+   "an": "FAR Rabat",
+   "hg": 0,
+   "ag": 1,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2026-12-09T20:00:00+00:00",
+   "h": 962,
+   "a": 969,
+   "hn": "Renaissance Berkane",
+   "an": "FAR Rabat",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2026-12-05T19:00:00+00:00",
+   "h": 12424,
+   "a": 969,
+   "hn": "Al Ahli Tripoli",
+   "an": "FAR Rabat",
+   "hg": 2,
+   "ag": 0,
+   "lg": "CAF Confederation Cup"
+  },
+  {
+   "date": "2026-11-28T19:00:00+00:00",
+   "h": 969,
+   "a": 24757,
+   "hn": "FAR Rabat",
+   "an": "Durban City",
+   "hg": 3,
+   "ag": 1,
+   "lg": "CAF Confederation Cup"
+  }
  ]
 }
