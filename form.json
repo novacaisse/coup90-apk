@@ -1623,5 +1623,377 @@
    "ag": 2,
    "lg": "Botola Pro"
   }
+ ],
+ "form_52": [
+  {
+   "date": "2026-12-20T14:00:00+00:00",
+   "h": 746,
+   "a": 52,
+   "hn": "Sunderland",
+   "an": "Crystal Palace",
+   "hg": 2,
+   "ag": 2,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-16T19:30:00+00:00",
+   "h": 52,
+   "a": 746,
+   "hn": "Crystal Palace",
+   "an": "Sunderland",
+   "hg": 1,
+   "ag": 0,
+   "lg": "League Cup"
+  },
+  {
+   "date": "2026-12-13T19:00:00+00:00",
+   "h": 52,
+   "a": 33,
+   "hn": "Crystal Palace",
+   "an": "Manchester United",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-10T17:45:00+00:00",
+   "h": 336,
+   "a": 52,
+   "hn": "Jagiellonia",
+   "an": "Crystal Palace",
+   "hg": 2,
+   "ag": 2,
+   "lg": "UEFA Europa League"
+  },
+  {
+   "date": "2026-12-05T15:00:00+00:00",
+   "h": 66,
+   "a": 52,
+   "hn": "Aston Villa",
+   "an": "Crystal Palace",
+   "hg": 3,
+   "ag": 3,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-02T19:30:00+00:00",
+   "h": 49,
+   "a": 52,
+   "hn": "Chelsea",
+   "an": "Crystal Palace",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Premier League"
+  }
+ ],
+ "form_42": [
+  {
+   "date": "2026-12-20T16:30:00+00:00",
+   "h": 42,
+   "a": 33,
+   "hn": "Arsenal",
+   "an": "Manchester United",
+   "hg": 3,
+   "ag": 2,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-13T14:00:00+00:00",
+   "h": 42,
+   "a": 35,
+   "hn": "Arsenal",
+   "an": "Bournemouth",
+   "hg": 4,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-09T20:00:00+00:00",
+   "h": 42,
+   "a": 541,
+   "hn": "Arsenal",
+   "an": "Real Madrid",
+   "hg": 2,
+   "ag": 4,
+   "lg": "UEFA Champions League"
+  },
+  {
+   "date": "2026-12-06T16:30:00+00:00",
+   "h": 47,
+   "a": 42,
+   "hn": "Tottenham",
+   "an": "Arsenal",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-02T20:15:00+00:00",
+   "h": 55,
+   "a": 42,
+   "hn": "Brentford",
+   "an": "Arsenal",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-29T16:30:00+00:00",
+   "h": 42,
+   "a": 50,
+   "hn": "Arsenal",
+   "an": "Manchester City",
+   "hg": 2,
+   "ag": 2,
+   "lg": "Premier League"
+  }
+ ],
+ "form_1346": [
+  {
+   "date": "2026-12-19T15:00:00+00:00",
+   "h": 35,
+   "a": 1346,
+   "hn": "Bournemouth",
+   "an": "Coventry",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-13T16:30:00+00:00",
+   "h": 1346,
+   "a": 66,
+   "hn": "Coventry",
+   "an": "Aston Villa",
+   "hg": 0,
+   "ag": 6,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-05T16:35:00+00:00",
+   "h": 33,
+   "a": 1346,
+   "hn": "Manchester United",
+   "an": "Coventry",
+   "hg": 3,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-01T20:00:00+00:00",
+   "h": 1346,
+   "a": 57,
+   "hn": "Coventry",
+   "an": "Ipswich",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-28T15:00:00+00:00",
+   "h": 63,
+   "a": 1346,
+   "hn": "Leeds",
+   "an": "Coventry",
+   "hg": 3,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-21T15:00:00+00:00",
+   "h": 1346,
+   "a": 52,
+   "hn": "Coventry",
+   "an": "Crystal Palace",
+   "hg": 3,
+   "ag": 2,
+   "lg": "Premier League"
+  }
+ ],
+ "form_49": [
+  {
+   "date": "2026-12-21T20:00:00+00:00",
+   "h": 49,
+   "a": 66,
+   "hn": "Chelsea",
+   "an": "Aston Villa",
+   "hg": 0,
+   "ag": 2,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-12T17:30:00+00:00",
+   "h": 50,
+   "a": 49,
+   "hn": "Manchester City",
+   "an": "Chelsea",
+   "hg": 3,
+   "ag": 3,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-05T12:30:00+00:00",
+   "h": 49,
+   "a": 40,
+   "hn": "Chelsea",
+   "an": "Liverpool",
+   "hg": 3,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-12-02T19:30:00+00:00",
+   "h": 49,
+   "a": 52,
+   "hn": "Chelsea",
+   "an": "Crystal Palace",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-27T20:00:00+00:00",
+   "h": 65,
+   "a": 49,
+   "hn": "Nottingham Forest",
+   "an": "Chelsea",
+   "hg": 3,
+   "ag": 2,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2026-11-21T15:00:00+00:00",
+   "h": 49,
+   "a": 63,
+   "hn": "Chelsea",
+   "an": "Leeds",
+   "hg": 1,
+   "ag": 4,
+   "lg": "Premier League"
+  }
+ ],
+ "form_742": [
+  {
+   "date": "2026-12-19T19:45:00+00:00",
+   "h": 736,
+   "a": 742,
+   "hn": "Charleroi",
+   "an": "Genk",
+   "hg": 2,
+   "ag": 3,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-11T19:45:00+00:00",
+   "h": 742,
+   "a": 260,
+   "hn": "Genk",
+   "an": "OH Leuven",
+   "hg": 0,
+   "ag": 2,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-05T19:45:00+00:00",
+   "h": 263,
+   "a": 742,
+   "hn": "Beerschot VA",
+   "an": "Genk",
+   "hg": 0,
+   "ag": 4,
+   "lg": "Cup"
+  },
+  {
+   "date": "2026-11-29T12:30:00+00:00",
+   "h": 735,
+   "a": 742,
+   "hn": "St. Truiden",
+   "an": "Genk",
+   "hg": 3,
+   "ag": 3,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-21T17:15:00+00:00",
+   "h": 742,
+   "a": 5902,
+   "hn": "Genk",
+   "an": "RAAL La Louvière",
+   "hg": 3,
+   "ag": 0,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-12T11:00:00+00:00",
+   "h": 742,
+   "a": 739,
+   "hn": "Genk",
+   "an": "AS Eupen",
+   "hg": 1,
+   "ag": 3,
+   "lg": "Friendlies Clubs"
+  }
+ ],
+ "form_259": [
+  {
+   "date": "2026-12-19T19:45:00+00:00",
+   "h": 259,
+   "a": 5902,
+   "hn": "Lommel United",
+   "an": "RAAL La Louvière",
+   "hg": 3,
+   "ag": 3,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-12T15:00:00+00:00",
+   "h": 734,
+   "a": 259,
+   "hn": "Kortrijk",
+   "an": "Lommel United",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-28T19:45:00+00:00",
+   "h": 259,
+   "a": 600,
+   "hn": "Lommel United",
+   "an": "Zulte Waregem",
+   "hg": 0,
+   "ag": 1,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-22T18:15:00+00:00",
+   "h": 259,
+   "a": 733,
+   "hn": "Lommel United",
+   "an": "Standard Liege",
+   "hg": 1,
+   "ag": 2,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-07T19:45:00+00:00",
+   "h": 740,
+   "a": 259,
+   "hn": "Antwerp",
+   "an": "Lommel United",
+   "hg": 2,
+   "ag": 2,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-01T17:30:00+00:00",
+   "h": 259,
+   "a": 631,
+   "hn": "Lommel United",
+   "an": "Gent",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Jupiler Pro League"
+  }
  ]
 }
