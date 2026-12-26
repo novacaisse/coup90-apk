@@ -1189,5 +1189,439 @@
    "ag": 1,
    "lg": "CAF Confederation Cup"
   }
+ ],
+ "form_569": [
+  {
+   "date": "2026-12-20T17:30:00+00:00",
+   "h": 1393,
+   "a": 569,
+   "hn": "Union St. Gilloise",
+   "an": "Club Brugge KV",
+   "hg": 2,
+   "ag": 2,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-13T15:00:00+00:00",
+   "h": 569,
+   "a": 261,
+   "hn": "Club Brugge KV",
+   "an": "KVC Westerlo",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-08T20:00:00+00:00",
+   "h": 492,
+   "a": 569,
+   "hn": "Napoli",
+   "an": "Club Brugge KV",
+   "hg": 2,
+   "ag": 1,
+   "lg": "UEFA Champions League"
+  },
+  {
+   "date": "2026-12-04T19:30:00+00:00",
+   "h": 569,
+   "a": 738,
+   "hn": "Club Brugge KV",
+   "an": "SK Beveren",
+   "hg": 1,
+   "ag": 2,
+   "lg": "Cup"
+  },
+  {
+   "date": "2026-11-29T17:30:00+00:00",
+   "h": 733,
+   "a": 569,
+   "hn": "Standard Liege",
+   "an": "Club Brugge KV",
+   "hg": 3,
+   "ag": 1,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-25T20:00:00+00:00",
+   "h": 569,
+   "a": 40,
+   "hn": "Club Brugge KV",
+   "an": "Liverpool",
+   "hg": 0,
+   "ag": 3,
+   "lg": "UEFA Champions League"
+  }
+ ],
+ "form_736": [
+  {
+   "date": "2026-12-19T19:45:00+00:00",
+   "h": 736,
+   "a": 742,
+   "hn": "Charleroi",
+   "an": "Genk",
+   "hg": 2,
+   "ag": 3,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-13T12:30:00+00:00",
+   "h": 554,
+   "a": 736,
+   "hn": "Anderlecht",
+   "an": "Charleroi",
+   "hg": 3,
+   "ag": 0,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-05T16:30:00+00:00",
+   "h": 736,
+   "a": 735,
+   "hn": "Charleroi",
+   "an": "St. Truiden",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Cup"
+  },
+  {
+   "date": "2026-11-28T19:45:00+00:00",
+   "h": 736,
+   "a": 738,
+   "hn": "Charleroi",
+   "an": "SK Beveren",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-21T15:00:00+00:00",
+   "h": 736,
+   "a": 735,
+   "hn": "Charleroi",
+   "an": "St. Truiden",
+   "hg": 2,
+   "ag": 2,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-07T15:00:00+00:00",
+   "h": 261,
+   "a": 736,
+   "hn": "KVC Westerlo",
+   "an": "Charleroi",
+   "hg": 1,
+   "ag": 5,
+   "lg": "Jupiler Pro League"
+  }
+ ],
+ "form_733": [
+  {
+   "date": "2026-12-20T12:30:00+00:00",
+   "h": 733,
+   "a": 554,
+   "hn": "Standard Liege",
+   "an": "Anderlecht",
+   "hg": 0,
+   "ag": 2,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-12T19:45:00+00:00",
+   "h": 600,
+   "a": 733,
+   "hn": "Zulte Waregem",
+   "an": "Standard Liege",
+   "hg": 4,
+   "ag": 2,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-29T17:30:00+00:00",
+   "h": 733,
+   "a": 569,
+   "hn": "Standard Liege",
+   "an": "Club Brugge KV",
+   "hg": 3,
+   "ag": 1,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-22T18:15:00+00:00",
+   "h": 259,
+   "a": 733,
+   "hn": "Lommel United",
+   "an": "Standard Liege",
+   "hg": 1,
+   "ag": 2,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-12T13:00:00+00:00",
+   "h": 163,
+   "a": 733,
+   "hn": "Borussia Mönchengladbach",
+   "an": "Standard Liege",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Friendlies Clubs"
+  },
+  {
+   "date": "2026-11-06T19:45:00+00:00",
+   "h": 733,
+   "a": 738,
+   "hn": "Standard Liege",
+   "an": "SK Beveren",
+   "hg": 3,
+   "ag": 0,
+   "lg": "Jupiler Pro League"
+  }
+ ],
+ "form_1393": [
+  {
+   "date": "2026-12-20T17:30:00+00:00",
+   "h": 1393,
+   "a": 569,
+   "hn": "Union St. Gilloise",
+   "an": "Club Brugge KV",
+   "hg": 2,
+   "ag": 2,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-13T17:30:00+00:00",
+   "h": 266,
+   "a": 1393,
+   "hn": "KV Mechelen",
+   "an": "Union St. Gilloise",
+   "hg": 0,
+   "ag": 4,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-12-10T20:00:00+00:00",
+   "h": 80,
+   "a": 1393,
+   "hn": "Lyon",
+   "an": "Union St. Gilloise",
+   "hg": 2,
+   "ag": 2,
+   "lg": "UEFA Europa League"
+  },
+  {
+   "date": "2026-12-04T20:00:00+00:00",
+   "h": 1393,
+   "a": 261,
+   "hn": "Union St. Gilloise",
+   "an": "KVC Westerlo",
+   "hg": 3,
+   "ag": 2,
+   "lg": "Cup"
+  },
+  {
+   "date": "2026-11-29T18:15:00+00:00",
+   "h": 1393,
+   "a": 631,
+   "hn": "Union St. Gilloise",
+   "an": "Gent",
+   "hg": 3,
+   "ag": 1,
+   "lg": "Jupiler Pro League"
+  },
+  {
+   "date": "2026-11-26T17:45:00+00:00",
+   "h": 1393,
+   "a": 347,
+   "hn": "Union St. Gilloise",
+   "an": "Lech Poznan",
+   "hg": 2,
+   "ag": 2,
+   "lg": "UEFA Europa League"
+  }
+ ],
+ "h2h_64_40": [
+  {
+   "date": "2017-02-04T15:00:00+00:00",
+   "h": 64,
+   "a": 40,
+   "hn": "Hull City",
+   "an": "Liverpool",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2016-09-24T14:00:00+00:00",
+   "h": 40,
+   "a": 64,
+   "hn": "Liverpool",
+   "an": "Hull City",
+   "hg": 5,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2015-04-28T18:45:00+00:00",
+   "h": 64,
+   "a": 40,
+   "hn": "Hull City",
+   "an": "Liverpool",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2014-10-25T14:00:00+00:00",
+   "h": 40,
+   "a": 64,
+   "hn": "Liverpool",
+   "an": "Hull City",
+   "hg": 0,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2014-01-01T15:00:00+00:00",
+   "h": 40,
+   "a": 64,
+   "hn": "Liverpool",
+   "an": "Hull City",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2013-12-01T14:05:00+00:00",
+   "h": 64,
+   "a": 40,
+   "hn": "Hull City",
+   "an": "Liverpool",
+   "hg": 3,
+   "ag": 1,
+   "lg": "Premier League"
+  }
+ ],
+ "h2h_57_55": [
+  {
+   "date": "2025-05-10T14:00:00+00:00",
+   "h": 57,
+   "a": 55,
+   "hn": "Ipswich",
+   "an": "Brentford",
+   "hg": 0,
+   "ag": 1,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2024-10-26T14:00:00+00:00",
+   "h": 55,
+   "a": 57,
+   "hn": "Brentford",
+   "an": "Ipswich",
+   "hg": 4,
+   "ag": 3,
+   "lg": "Premier League"
+  },
+  {
+   "date": "2019-04-10T18:45:00+00:00",
+   "h": 55,
+   "a": 57,
+   "hn": "Brentford",
+   "an": "Ipswich",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Championship"
+  },
+  {
+   "date": "2018-09-18T18:45:00+00:00",
+   "h": 57,
+   "a": 55,
+   "hn": "Ipswich",
+   "an": "Brentford",
+   "hg": 1,
+   "ag": 1,
+   "lg": "Championship"
+  },
+  {
+   "date": "2018-04-07T14:00:00+00:00",
+   "h": 55,
+   "a": 57,
+   "hn": "Brentford",
+   "an": "Ipswich",
+   "hg": 1,
+   "ag": 0,
+   "lg": "Championship"
+  },
+  {
+   "date": "2017-08-19T14:00:00+00:00",
+   "h": 57,
+   "a": 55,
+   "hn": "Ipswich",
+   "an": "Brentford",
+   "hg": 2,
+   "ag": 0,
+   "lg": "Championship"
+  }
+ ],
+ "h2h_965_969": [
+  {
+   "date": "2025-05-08T19:00:00+00:00",
+   "h": 969,
+   "a": 965,
+   "hn": "FAR Rabat",
+   "an": "Moghreb Tetouan",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2024-12-25T17:00:00+00:00",
+   "h": 965,
+   "a": 969,
+   "hn": "Moghreb Tetouan",
+   "an": "FAR Rabat",
+   "hg": 1,
+   "ag": 2,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2024-06-02T17:00:00+00:00",
+   "h": 965,
+   "a": 969,
+   "hn": "Moghreb Tetouan",
+   "an": "FAR Rabat",
+   "hg": 2,
+   "ag": 2,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2024-01-04T19:00:00+00:00",
+   "h": 969,
+   "a": 965,
+   "hn": "FAR Rabat",
+   "an": "Moghreb Tetouan",
+   "hg": 3,
+   "ag": 0,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2023-04-16T22:00:00+00:00",
+   "h": 969,
+   "a": 965,
+   "hn": "FAR Rabat",
+   "an": "Moghreb Tetouan",
+   "hg": 2,
+   "ag": 1,
+   "lg": "Botola Pro"
+  },
+  {
+   "date": "2022-11-14T19:00:00+00:00",
+   "h": 965,
+   "a": 969,
+   "hn": "Moghreb Tetouan",
+   "an": "FAR Rabat",
+   "hg": 0,
+   "ag": 2,
+   "lg": "Botola Pro"
+  }
  ]
 }
