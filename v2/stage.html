@@ -62,7 +62,7 @@ function duel(D){const [A,B]=D.teams;const bl=el('f',{background:A.c});const br=
  tl.fromTo(cd,{y:1700,rotation:30,rotationY:0},{y:0,rotation:-6,duration:.35,ease:'back.out(1.3)'},tv+.05);sfx('w',tv+.05);
  [.5,.75,1,1.2].forEach((x,i)=>{tl.fromTo(cd,{scale:1},{scale:1.07+i*.03,duration:.09,yoyo:true,repeat:1},tv+x);sfx('h',tv+x)});sfx('r',tv);
  const T=tv+1.5,F=D.p[0]>=D.p[2]?0:1,fav=F==0?A:B;tl.to(cd,{scale:7,rotation:12,opacity:0,duration:.18,ease:'power2.in'},T-.16);
- tl.set(dim,{opacity:0},T);const pa=D.p[0]/100*1080,pn=D.p[1]/100*1080;tl.set(o,{sk:46},T).to(o,{d:pa,n:pn,duration:.45,ease:'back.out(1.5)'},T);
+ tl.set(dim,{opacity:0},T);const wd=D.p.map(x=>x/100*1080),iu=F?0:2;wd[1]=Math.max(wd[1],165);wd[iu]=Math.max(wd[iu],140);wd[F?2:0]=1080-wd[1]-wd[iu];const pa=wd[0],pn=wd[1];tl.set(o,{sk:46},T).to(o,{d:pa,n:pn,duration:.45,ease:'back.out(1.5)'},T);
  const fl=el('f',{background:'#fff',zIndex:40});tl.fromTo(fl,{opacity:0},{opacity:0,duration:.001},0).fromTo(fl,{opacity:1},{opacity:0,duration:.3,immediateRender:false},T);shake(T,34);sfx('b',T);
  const cx=F?(pa+pn+1080)/2+10:pa/2-5,fw=(F?1080-pa-pn:pa)-90;const ux=F?pa/2:(pa+pn+1080)/2;const FE=F?R:L,UE=F?L:R,fx=F?795:285,fy=F?1150:915,ux0=F?285:795,uy0=F?915:1150;
  tl.set(FE,{x:cx-fx,y:640-fy,scale:.2,rotation:0},T).to(FE,{scale:1.0,duration:.4,ease:'back.out(1.8)'},T);tl.set(UE,{x:ux-ux0,y:700-uy0,scale:.24,rotation:0},T);

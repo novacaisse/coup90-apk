@@ -26,7 +26,7 @@ def now(): return A.parse_ko(os.environ['AUTO_NOW']) if os.environ.get('AUTO_NOW
 def state():
     try: return json.load(urllib.request.urlopen('https://raw.githubusercontent.com/novacaisse/coup90-apk/medias/v2_state.json', timeout=30))
     except urllib.error.HTTPError as e:
-        if e.code == 404: return dict(quiz=[541, 42, 1577, 4512], expert=None, used={}, done=[])
+        if e.code == 404: return dict(quiz=[541, 42, 1577, 4512], expert=dict(date='2026-12-27', n='ASEC Mimosas'), used={}, done=[])
         raise
 def nm(i, n): return NAMES.get(i) or A.short_name(n)
 def hh(ko): d = A.parse_ko(ko); return f"{d.hour}h{d.minute:02d}" if d.minute else f"{d.hour}h"
@@ -46,7 +46,10 @@ def logo(i):
     except Exception as e: A.log('logo illisible', i, e); return False
 rgb = lambda c: [int(c[k:k + 2], 16) for k in (1, 3, 5)]
 def far(a, b): return sum((x - y) ** 2 for x, y in zip(rgb(a), rgb(b))) ** .5 > 100
-def team(i, n): return dict(id=i, n=nm(i, n), c=crest.colour(str(i)))
+def team(i, n):
+    c = crest.colour(str(i)); r, g, b = rgb(c)
+    if .299 * r + .587 * g + .114 * b > 150 and b < 120: c = '#%02X%02X%02X' % tuple(int(x * .66) for x in (r, g, b))   # jaunes foncés : textes blancs et jaunes lisibles
+    return dict(id=i, n=nm(i, n), c=c)
 def pair(c):
     a, b = team(c['h'], c['hn']), team(c['a'], c['an'])
     if not far(a['c'], b['c']): b['c'] = next(x for x in ('#1C1C26', '#5B3FA0', '#E8590C') if far(a['c'], x))
@@ -85,7 +88,7 @@ def quiz(st, rng, tag):
 def duel(P, st, day, pub):
     used = st['used'].get(str(day), [])
     C = [c for c in P if c['fame'] >= BIG and A.parse_ko(c['ko']) >= pub + dt.timedelta(minutes=45)]
-    C.sort(key=lambda c: (c['fid'] != st.get('reserved'), c['fid'] in used, A.parse_ko(c['ko']) < pub + dt.timedelta(hours=2), -c['fame'], -A.parse_ko(c['ko']).timestamp()))
+    C.sort(key=lambda c: (c['fid'] != st.get('reserved'), c['fid'] in used, max(c['m'][0], c['m'][2]) > .75, A.parse_ko(c['ko']) < pub + dt.timedelta(hours=2), -c['fame'], -A.parse_ko(c['ko']).timestamp()))
     for c in C[:6]:
         if not (logo(c['h']) and logo(c['a'])): continue
         R = rounds(c['h'], c['a'])
@@ -99,9 +102,10 @@ def duel(P, st, day, pub):
         return D, dict(title=f"Le duel : {a['n']} – {b['n']}", desc=f"⚔️ LE DUEL : {a['n']} – {b['n']}, {wl} ({lg(c)})\n\nForme, buts, face-à-face : les deux clubs s'affrontent chiffre contre chiffre.\n\n{q}\n\n{SURE}\n\n{SITE}\n\n#foot #football {tags} #Coup90", yt=f"{a['n']} – {b['n']} : le duel en chiffres #Shorts", ko=[c['ko']], fids=[c['fid']])
     return None
 def piege(P, st, day):
-    for keep, need in ((1, 4), (0, 4), (1, 3), (0, 3)):                # garde si possible la plus belle affiche pour Le Duel du lendemain
-        r = _piege(P, st, day, keep, need)
-        if r: return r
+    for mn in (95, 60):                                                # d'abord uniquement de grandes affiches
+        for keep, need in ((1, 4), (0, 4), (1, 3), (0, 3)):            # garde si possible la plus belle affiche pour Le Duel du lendemain
+            r = _piege([c for c in P if c['fame'] >= mn], st, day, keep, need)
+            if r: return r
     st['reserved'] = None
 def _piege(P, st, day, keep, need):
     mx = lambda c: max(c['m'][0], c['m'][2])
@@ -113,7 +117,7 @@ def _piege(P, st, day, keep, need):
     ok = [c for c in P[:24] if logo(c['h']) and logo(c['a'])]
     T = [c for c in ok if mx(c) < .5]; F = [c for c in ok if mx(c) >= .5]
     if not T or len(F) < need: return None
-    S = sorted(F[:need], key=lambda c: c['ko']) + [T[0]]
+    S = F[:need] + [T[0]]                                              # la plus grande affiche d'abord, le piège à la fin
     if sum(c['fame'] >= 65 for c in S) < 3: return None                # pas assez d'affiches connues
     M = []
     for c in S: a, b = pair(c); M.append(dict(t=[a, b], p=pct(c['m']), when=f"Demain {hh(c['ko'])}, {lg(c)}"))
