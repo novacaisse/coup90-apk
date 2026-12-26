@@ -1,0 +1,8 @@
+out/
+qa/
+big/
+logos/
+__pycache__/
+plan.json
+publish.json
+colours.json

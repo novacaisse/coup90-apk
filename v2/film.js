@@ -1,0 +1,8 @@
+let pw;for(const m of['/opt/npm-tools/node_modules/playwright','playwright','playwright-core'])try{pw=require(m);break}catch(e){}
+const {chromium}=pw;const fs=require('fs'),{spawn}=require('child_process');
+(async()=>{const [,,k,data,out,fmt='V',...st]=process.argv;const clip=fmt=='F'?{x:0,y:290,width:1080,height:1350}:undefined;const b=await chromium.launch({executablePath:['/usr/bin/google-chrome','/usr/bin/chromium'].find(x=>fs.existsSync(x)),args:['--allow-file-access-from-files','--force-color-profile=srgb']});const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{console.error('ERR',e.message);process.exit(1)});
+await p.goto('file://'+__dirname+'/stage.html');const D=JSON.parse(fs.readFileSync(data));const r=await p.evaluate(([k,D])=>window.go(k,D),[k,D]);fs.writeFileSync(out+'.json',JSON.stringify(r));console.log(k,'durée',r.E);
+const shot=async t=>{await p.evaluate(t=>window.seek(t),t);return p.screenshot({type:'jpeg',quality:92,clip})};
+if(st.length){for(const t of st)fs.writeFileSync(`${out}_${t}.jpg`,await shot(+t))}else{const N=Math.round(r.E*30);const tmp=out+'.tmp.mp4';const f=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-vf','scale=in_range=pc:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','18',tmp],{stdio:['pipe','inherit','inherit']});
+for(let i=0;i<N;i++){if(!f.stdin.write(await shot(i/30)))await new Promise(r=>f.stdin.once('drain',r))}f.stdin.end();await new Promise((r,j)=>f.on('close',c=>c?j(c):r()));fs.renameSync(tmp,out+'.mp4')}
+await b.close()})().catch(e=>{console.error(e);process.exit(1)});
