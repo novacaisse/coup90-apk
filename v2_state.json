@@ -19,11 +19,15 @@
   50,
   81,
   980,
-  6411
+  6411,
+  33,
+  80,
+  247,
+  906
  ],
  "expert": {
   "date": "2026-12-30",
-  "n": "Asante Kotoko"
+  "n": "MC Alger"
  },
  "used": {
   "2026-12-30": [
@@ -39,7 +43,8 @@
   "2026-12-28-morning",
   "2026-12-29-morning",
   "2026-12-29-evening",
-  "2026-12-30-morning"
+  "2026-12-30-morning",
+  "2026-12-30-evening"
  ],
- "reserved": 1557537
+ "reserved": null
 }
