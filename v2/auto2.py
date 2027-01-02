@@ -3,12 +3,12 @@
   auto2.py run morning|evening   -> plan + rendu + contrôles + publish.json (ne publie rien)
   auto2.py push                  -> héberge les vidéos sur la branche medias et enregistre l'état
   auto2.py lint                  -> dernier contrôle juste avant publication
-Clé API-Football : variable APIFOOTBALL_KEY uniquement. AUTO_NOW=2026-12-28T06:30:00Z simule une heure (essais)."""
+Clé API-Football : variable APIFOOTBALL_KEY uniquement. Secours sans API : COUP90_DB=fichier (voir les consignes de la tâche). AUTO_NOW=2026-12-28T06:30:00Z simule une heure (essais)."""
 import os, sys, json, re, subprocess, tempfile, datetime as dt, hashlib, shutil, random, time, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.dirname(HERE)]
 import auto as A
 os.chdir(HERE)
-import crest
+import crest, dbsource
 UTC = dt.timezone.utc
 START = '2026-12-28'                       # premier jour du nouveau style automatique
 REPO = 'https://github.com/novacaisse/coup90-apk'
@@ -128,6 +128,7 @@ def _piege(P, st, day, keep, need):
     j, dl = A.fr_day(day); rows = '\n'.join(f"• {hh(c['ko'])} {nm(c['h'], c['hn'])} – {nm(c['a'], c['an'])}" for c in sorted(S, key=lambda c: c['ko']))
     return dict(matches=M, stars=[x[2] for x in sorted(stars)[:4]], q=q, cta=CTA), dict(title=f'{len(S)} matchs, 1 piège', desc=f"{'🟨' * need}🟥 {len(S)} matchs demain, {j} {dl}, et un piège.\n\n{rows}\n\n{q}\n\n{SURE}\n\n{SITE}\n\n#foot #football #matchsdujour #Coup90", yt=f'{len(S)} matchs, 1 piège : {j} {dl} #Shorts', ko=[c['ko'] for c in S], fids=[c['fid'] for c in S])
 def run(kind):
+    if os.environ.get('COUP90_DB'): dbsource.install(A, os.environ['COUP90_DB'])
     n = now(); today = n.date(); st = state(); key = f'{today}-{kind}'
     if str(today) < START: A.log(f'STOP : le nouveau style automatique démarre le {START}.'); sys.exit(10)
     if key in st['done']: A.log('STOP : déjà produit et hébergé aujourd’hui', key); sys.exit(10)
